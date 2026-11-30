@@ -1,4 +1,7 @@
-![BlueWhaleX — a blue whale swimming under cyan light in a dark ocean](./assets/bluewhalex-banner.webp)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/bluewhalex-still.png">
+  <img src="./assets/bluewhalex-sonar.svg" alt="BlueWhaleX — AI tools and automation, with a swimming pixel-art whale and animated sonar rings">
+</picture>
 
 # Hi, I’m Blue.
 

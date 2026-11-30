@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 300 100" role="img" aria-labelledby="title desc">
+  <title id="title">BlueWhaleX</title>
+  <desc id="desc">A blue pixel-art whale swims through sonar rings beside the BlueWhaleX wordmark.</desc>
+  <style>
+    .whale { animation: swim 6s steps(4, end) infinite; }
+    .tail { transform-origin: 12px 14px; animation: kick 3s steps(3, end) infinite; }
+    .fin { transform-origin: 40px 19px; animation: kick 6s steps(3, end) infinite reverse; }
+    .bubbles { animation: rise 5s steps(12, end) infinite; }
+    .late { animation-delay: -2.5s; }
+    .ring { transform-origin: 0 0; animation: echo 6s linear infinite; }
+    .offset { animation-delay: -3s; }
+    @keyframes swim {
+      0%, 100% { transform: translate(0, 2px); }
+      50% { transform: translate(3px, -2px); }
+    }
+    @keyframes kick {
+      0%, 100% { transform: rotate(-6deg); }
+      50% { transform: rotate(8deg); }
+    }
+    @keyframes rise {
+      0% { transform: translate(0, 5px); opacity: 0; }
+      20%, 75% { opacity: .85; }
+      100% { transform: translate(2px, -9px); opacity: 0; }
+    }
+    @keyframes echo {
+      0% { transform: scale(.35); opacity: 0; }
+      20% { opacity: .6; }
+      100% { transform: scale(1.2); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .whale, .tail, .fin, .bubbles, .ring { animation: none; }
+      .ring { opacity: .18; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sea" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0c3b54"/><stop offset=".55" stop-color="#09243e"/><stop offset="1" stop-color="#061429"/>
+    </linearGradient>
+    <pattern id="plankton" width="59" height="37" patternUnits="userSpaceOnUse">
+      <path fill="#76d6d1" opacity=".3" d="M8 10h1v1H8z M48 26h1v1h-1z"/>
+      <path fill="#65b1c7" opacity=".23" d="M28 32h2v1h-2z M33 5h1v1h-1z"/>
+    </pattern>
+    <path id="pulse" d="M-6-20H6v2h5v3h4v4h3v5h2V6h-2v5h-3v4h-4v3H6v2H-6v-2h-5v-3h-4v-4h-3V6h-2V-6h2v-5h3v-4h4v-3h5z"/>
+    <!-- Pixel glyphs on a five-by-seven grid. -->
+    <path id="glyph-B" d="M0 0h4v1h-4z M0 1h1v1h-1z M4 1h1v1h-1z M0 2h1v1h-1z M4 2h1v1h-1z M0 3h4v1h-4z M0 4h1v1h-1z M4 4h1v1h-1z M0 5h1v1h-1z M4 5h1v1h-1z M0 6h4v1h-4z"/>
+    <path id="glyph-l" d="M0 0h2v1h-2z M1 1h1v1h-1z M1 2h1v1h-1z M1 3h1v1h-1z M1 4h1v1h-1z M1 5h1v1h-1z M1 6h2v1h-2z"/>
+    <path id="glyph-u" d="M0 2h1v1h-1z M4 2h1v1h-1z M0 3h1v1h-1z M4 3h1v1h-1z M0 4h1v1h-1z M4 4h1v1h-1z M0 5h1v1h-1z M3 5h2v1h-2z M1 6h2v1h-2z M4 6h1v1h-1z"/>
+    <path id="glyph-e" d="M1 2h3v1h-3z M0 3h1v1h-1z M4 3h1v1h-1z M0 4h5v1h-5z M0 5h1v1h-1z M1 6h4v1h-4z"/>
+    <path id="glyph-W" d="M0 0h1v1h-1z M4 0h1v1h-1z M0 1h1v1h-1z M4 1h1v1h-1z M0 2h1v1h-1z M4 2h1v1h-1z M0 3h1v1h-1z M2 3h1v1h-1z M4 3h1v1h-1z M0 4h1v1h-1z M2 4h1v1h-1z M4 4h1v1h-1z M0 5h2v1h-2z M3 5h2v1h-2z M0 6h1v1h-1z M4 6h1v1h-1z"/>
+    <path id="glyph-h" d="M0 0h1v1h-1z M0 1h1v1h-1z M0 2h1v1h-1z M2 2h2v1h-2z M0 3h2v1h-2z M4 3h1v1h-1z M0 4h1v1h-1z M4 4h1v1h-1z M0 5h1v1h-1z M4 5h1v1h-1z M0 6h1v1h-1z M4 6h1v1h-1z"/>
+    <path id="glyph-a" d="M1 2h3v1h-3z M4 3h1v1h-1z M1 4h4v1h-4z M0 5h1v1h-1z M4 5h1v1h-1z M1 6h4v1h-4z"/>
+    <path id="glyph-X" d="M0 0h1v1h-1z M4 0h1v1h-1z M0 1h1v1h-1z M4 1h1v1h-1z M1 2h1v1h-1z M3 2h1v1h-1z M2 3h1v1h-1z M1 4h1v1h-1z M3 4h1v1h-1z M0 5h1v1h-1z M4 5h1v1h-1z M0 6h1v1h-1z M4 6h1v1h-1z"/>
+  </defs>
+  <rect width="300" height="100" fill="url(#sea)"/>
+  <g shape-rendering="crispEdges">
+    <!-- Broken bands of light at the waterline and stepped shafts below. -->
+    <path fill="#2b7290" opacity=".25" d="M103 0h16v3h-5v5h-6v4h-6v4h-5v4h-6v-4h4v-5h4V6h4z M199 0h23v4h-8v4h-8v5h-8v5h-8v4h-8v4h-7v-4h5v-6h6v-5h6V5h7z M264 0h15v3h-5v5h-7v6h-6v4h-7v4h-5v-5h4v-6h5V6h6z"/>
+    <path fill="#2d8090" opacity=".65" d="M0 1h29v1H0z M34 2h14v1H34z M81 1h27v1H81z M121 4h13v1h-13z M169 1h35v1h-35z M212 3h14v1h-14z M244 1h37v1h-37z"/>
+    <rect width="300" height="100" fill="url(#plankton)"/>
+    <!-- The two ridges are offset so the floor has depth. -->
+    <path fill="#0c3044" d="M0 91h12v-2h9v-4h9v2h8v3h12v2h33v-2h14v-2h9v2h13v4h33v-2h15v-3h8v-2h10v2h12v4h16v1h22v-3h15v-4h9v-3h12v2h10v3h19v11H0z"/>
+    <path fill="#071b30" d="M0 93h15v-2h9v2h12v3h23v-2h10v-1h10v2h15v2h48v-2h12v-3h9v-1h11v2h14v3h27v1h23v-2h13v-2h18v2h12v1h19v4H0z"/>
+    <g transform="translate(240 49)" fill="none" stroke="#4bafbe" stroke-width=".6">
+      <use class="ring" href="#pulse"/><use class="ring offset" href="#pulse"/>
+    </g>
+    <!-- Each unit in the whale drawing represents one sprite pixel. -->
+    <g transform="translate(156 22) scale(1.8)">
+      <g class="whale">
+        <g class="tail">
+          <path fill="#082033" d="M0 0h4v2h4v3h3v4h2V7h3V4h3v1h1v6h-2v3h-3v4h-6v-5H6v-3H3V7H1V4H0z"/>
+          <path fill="#38849b" d="M1 1h3v2h4v3h3v4h2v1h2V8h2V6h2v4h-2v3h-3v3h-3v-4H8V9H5V7H3V4H1z"/>
+          <path fill="#6bc2ca" d="M1 1h3v2h4v1H4V3H1z M16 8h2V6h1v3h-3z"/>
+        </g>
+        <path fill="#082033" d="M10 11h6v2h5v-1h5v-2h3V8h2V5h2v3h6V7h7V6h9v1h6v1h4v2h4v2h3v2h2v5h-2v2h-4v2h-5v2h-8v1H43v-1h-7v-1h-5v-2h-6v-2h-5v-2h-6v-2h-4z"/>
+        <path fill="#367f99" d="M11 12h5v2h6v-1h5v-2h3V9h2V7h1v2h7V8h7V7h8v1h6v1h4v2h4v2h3v2h1v3h-3v2h-7v2h-8v1H41v-1h-7v-2h-7v-2h-6v-2h-6v-1h-4z"/>
+        <path fill="#559db0" d="M26 13h5v-2h9V9h7V8h9v1h6v1h3v2h4v2h-7v-1h-9v-1H42v1h-6v1H26z"/>
+        <path fill="#8ad4d2" d="M37 10h6V9h6V8h6v1h4v1H48v1H37z M60 11h3v1h-3z"/>
+        <path fill="#215573" d="M15 15h7v1h6v1h6v1h8v1h11v-1h8v-1h10v-2h2v3h-3v2h-9v2h-8v2H41v-1h-7v-2h-6v-2h-6v-2h-7z"/>
+        <path fill="#a1c8c8" d="M40 20h11v-1h11v-1h8v-1h2v2h-3v2h-6v2h-8v2H44v-1h-5v-2h-4v-2z"/>
+        <path fill="#6493a3" d="M45 21h2v3h-2z M50 20h2v4h-2z M55 20h2v3h-2z M60 19h2v3h-2z M65 19h2v2h-2z"/>
+        <path fill="#70b3bf" d="M29 14h2v1h-2z M34 12h2v1h-2z M39 14h1v1h-1z M43 12h2v1h-2z M49 14h3v1h-3z M55 11h2v1h-2z"/>
+        <path fill="#091a2c" d="M58 14h3v3h-3z"/><path fill="#dcfff0" d="M59 14h1v1h-1z"/>
+        <g class="fin">
+          <path fill="#102f48" d="M40 18h5v3h-2v3h-3v3h-3v2h-4v-2h1v-3h2v-3h2v-2h2z"/>
+          <path fill="#42859d" d="M40 19h3v2h-2v3h-3v2h-3v1h-1v-1h2v-3h2v-2h2z"/>
+        </g>
+      </g>
+    </g>
+    <g fill="none" stroke="#85d8dd" stroke-width=".8">
+      <g class="bubbles"><rect x="277" y="40" width="2.8" height="2.8"/><rect x="282" y="32" width="1.6" height="1.6"/></g>
+      <g class="bubbles late"><rect x="273" y="30" width="2" height="2"/></g>
+    </g>
+    <g transform="translate(14 37) scale(2.15)" fill="#e4fbf6" aria-label="BlueWhaleX">
+      <use href="#glyph-B" x="0"/>
+      <use href="#glyph-l" x="6"/>
+      <use href="#glyph-u" x="10"/>
+      <use href="#glyph-e" x="16"/>
+      <use href="#glyph-W" x="22"/>
+      <use href="#glyph-h" x="28"/>
+      <use href="#glyph-a" x="34"/>
+      <use href="#glyph-l" x="40"/>
+      <use href="#glyph-e" x="44"/>
+      <use href="#glyph-X" x="50"/>
+    </g>
+    <path fill="#6ce2d4" d="M15 62h1v1h1v1h1v1h-1v1h-1v1h-1v-2h1v-1h-1z"/>
+    <text x="23" y="67" font-family="Consolas, monospace" font-size="5.6" fill="#a9d8de">AI tools &amp; automation</text>
+  </g>
+</svg>
